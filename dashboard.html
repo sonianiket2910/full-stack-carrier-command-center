@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship Tracker - Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="navbar">
+    <h2>Internship Tracker</h2>
+    <div>
+      <span id="userName"></span>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- counts -->
+    <div class="stats">
+      <div class="stat-box">Total: <b id="totalCount">0</b></div>
+      <div class="stat-box">Applied: <b id="appliedCount">0</b></div>
+      <div class="stat-box">Interview: <b id="interviewCount">0</b></div>
+      <div class="stat-box">Offered: <b id="offeredCount">0</b></div>
+      <div class="stat-box">Rejected: <b id="rejectedCount">0</b></div>
+    </div>
+
+    <!-- add / edit form -->
+    <div class="card">
+      <h3 id="formTitle">Add Internship</h3>
+      <form id="internshipForm">
+        <input type="text" id="company" placeholder="Company name" required>
+        <input type="text" id="role" placeholder="Role (e.g. Web Developer Intern)" required>
+        <select id="status">
+          <option value="Applied">Applied</option>
+          <option value="Interview">Interview</option>
+          <option value="Offered">Offered</option>
+          <option value="Rejected">Rejected</option>
+        </select>
+        <input type="date" id="appliedDate">
+        <input type="text" id="link" placeholder="Job link (optional)">
+        <textarea id="notes" placeholder="Notes (optional)"></textarea>
+        <button type="submit" id="saveBtn">Add</button>
+        <button type="button" id="cancelBtn" style="display:none;">Cancel</button>
+      </form>
+    </div>
+
+    <!-- list -->
+    <div class="card">
+      <h3>My Applications</h3>
+      <select id="filterStatus">
+        <option value="All">All</option>
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Offered">Offered</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Date</th>
+            <th>Notes</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+      <p id="emptyMsg">No internships added yet.</p>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

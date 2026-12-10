@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f2f4f8;
+  color: #333;
+}
+
+/* login page */
+.auth-box {
+  width: 350px;
+  margin: 80px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.auth-box h1 {
+  font-size: 24px;
+  color: #2c5aa0;
+}
+
+#message {
+  color: red;
+  font-size: 14px;
+}
+
+.switch {
+  font-size: 14px;
+}
+
+
+input, select, textarea {
+  width: 100%;
+  padding: 9px;
+  margin: 6px 0;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  background-color: #2c5aa0;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+button:hover {
+  background-color: #1f4278;
+}
+
+
+.navbar {
+  background-color: #2c5aa0;
+  color: white;
+  padding: 10px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.navbar button {
+  background-color: white;
+  color: #2c5aa0;
+  margin-left: 10px;
+}
+
+.container {
+  max-width: 950px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.stat-box {
+  background: white;
+  padding: 12px 18px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+#cancelBtn {
+  background-color: gray;
+}
+
+#filterStatus {
+  width: 160px;
+  margin-bottom: 10px;
+}
+
+/* table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background-color: #eef2f8;
+}
+
+td button {
+  margin-right: 5px;
+  padding: 5px 9px;
+}
+
+.delete-btn {
+  background-color: #c0392b;
+}
+
+.delete-btn:hover {
+  background-color: #962d22;
+}
+
+.status-Applied { color: #2c5aa0; font-weight: bold; }
+.status-Interview { color: #d68910; font-weight: bold; }
+.status-Offered { color: green; font-weight: bold; }
+.status-Rejected { color: red; font-weight: bold; }
+
+#emptyMsg {
+  text-align: center;
+  color: gray;
+}
+
+
+@media (max-width: 700px) {
+  .auth-box {
+    width: 90%;
+    margin-top: 40px;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
